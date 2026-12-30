@@ -1660,6 +1660,21 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
 .sv-err{position:absolute;top:50%;right:18px;left:18px;z-index:4;transform:translateY(-50%);display:none;padding:14px;border-radius:14px;background:rgba(0,0,0,.6);color:#fff;font-size:.88rem;line-height:1.8;text-align:center}
 .sv.err .sv-err{display:block}
 
+.pdf-dl{display:inline-flex;align-items:center;gap:14px;margin-top:18px;padding:10px 12px 10px 22px;border-radius:18px;
+  border:1.5px solid rgba(201,157,66,.55);background:linear-gradient(135deg,rgba(201,157,66,.16),rgba(201,157,66,.05));
+  color:inherit;text-align:start;transition:transform .3s var(--ease),border-color .3s,background-color .3s,box-shadow .3s}
+.pdf-dl:hover{transform:translateY(-2px);border-color:var(--orange);box-shadow:0 16px 34px -16px rgba(184,141,49,.7)}
+.pdf-ic{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:var(--orange);color:#fff}
+.pdf-ic svg{width:22px;height:22px;transition:transform .3s var(--ease)}
+.pdf-dl:hover .pdf-ic svg{transform:translateY(2px)}
+.pdf-tx{display:flex;flex-direction:column;line-height:1.35}
+.pdf-tx b{font-size:1.02rem;font-weight:800}
+.pdf-tx small{font-size:.8rem;opacity:.7;margin-top:2px}
+.pdf-tag{flex:none;font-size:.72rem;font-weight:800;letter-spacing:.06em;padding:4px 9px;border-radius:8px;border:1px solid rgba(201,157,66,.5);color:var(--orange)}
+.hero-copy .pdf-dl{align-self:center}
+.pdf-tx b{white-space:nowrap}
+@media (max-width:420px){.pdf-dl{gap:10px;padding-inline-end:14px}.pdf-tx b{font-size:.95rem}.pdf-ic{width:42px;height:42px}}
+
 </style>
 </head>
 <body>
@@ -1731,6 +1746,11 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
         <a class="btn btn-primary" href="#support" data-to="#support">كن شريكاً في الأثر <svg><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="#about" data-to="#about">اكتشف القصة</a>
       </div>
+      <a class="pdf-dl hero-in" href="thekr-annual-report-2026.pdf" download="التقرير السنوي ذكر 2026.pdf" aria-label="تحميل التقرير السنوي 2026 بصيغة PDF">
+        <span class="pdf-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span>
+        <span class="pdf-tx"><b>تحميل التقرير السنوي 2026</b><small>18 صفحة · حجم 8 ميجابايت</small></span>
+        <span class="pdf-tag">PDF</span>
+      </a>
     </div>
 
   </div>
